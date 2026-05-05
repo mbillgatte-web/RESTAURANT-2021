@@ -1,0 +1,27 @@
+.Murielle
+{ 
+    border-radius: 10px;
+    border: solid 2px rgb(162, 162, 184);
+    text-align: center;
+    padding: 15px 0;
+    width: 350px;
+    box-shadow: 10px 5px 5px rgb(93, 56, 61);
+    margin-left:  250px; 
+}
+h1{
+    font-size: 23px;
+    margin-left: 450px;
+    color:rgb(0, 140, 255);
+    width: 450px;
+    box-shadow: 5px 2px 2px rgb(48, 30, 34);
+    margin-bottom: 60px;
+    margin-block-end: 50px;
+}
+body{
+  background-color: rgb(224, 90, 159)
+}
+
+button{
+    margin-top: 15px;
+    border-radius: 90%;
+}

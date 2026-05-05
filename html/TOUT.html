@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <title>document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .recette {
+            margin-bottom: 10%;
+            border: 1px solid #e4d1d1;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Recettes de cuisine</h1>
+
+    <input type="text" id="searchInput" placeholder="Rechercher une recette...">
+    <button onclick="search()">Rechercher</button>
+
+    <div id="recettes">
+        <div class="recette">
+            <h2>Recette de Chips de pommes </h2>
+           
+            <details>
+                <p>
+                <summary>  <strong> Ingrédients : </strong> </summary>
+            <ul>
+        
+            <li> Pommes</li>
+            <li> Huile de cuissons</li> 
+            <li> Poivre blanc </li>
+            <li> Sel </li>
+            
+        
+            </ul> 
+                 </p>
+               
+               </details>
+
+          
+            <p>  <a href="recettes/eru.pdf" download>Télécharger la recette</a></p> 
+        </div>
+        
+        <video src="../Video/pomme crouti.mp4.mp4" controls ></video>
+        <div class="recette">
+            <h2>Recette de Chips de pommes</h2>
+            
+            <details>
+                <p>
+                <summary>  <strong> Ingrédients : </strong> </summary>
+            <ul>
+        
+            <li> Pommes</li>
+            <li> Huile de cuissons </li> 
+            <li> Poivre blanc </li>
+            <li> Sel</li>
+            
+        
+            </ul> 
+                 </p>
+               
+               </details>
+           
+
+            <img src="../images/IAI.jpg" alt="recette_cuisine">
+            <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a>
+            <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+        </div>
+    </div>
+
+    <script>
+        function search() {
+            var input = document.getElementById('searchInput').value.toLowerCase();
+            var recettes = document.getElementsByClassName('recette');
+
+            for (var i = 0; i < recettes.length; i++) 
+            {
+                  
+                var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+                 if (titre.includes(input))
+                            {
+                    recettes[i].style.display = '';
+                            }  
+                 else
+                        {
+                    recettes[i].style.display = "Rien" ;
+                        }
+            }
+        }
+    </script>
+    
+
+
+
+
+
+
+
+    <h1>Recettes de cuisine</h1>
+
+    <input type="text" id="searchInput" placeholder="Rechercher une recette...">
+    <button onclick="search()">Rechercher</button>
+
+    <div id="recettes">
+        <div class="recette">
+            <h2>Recette de la PIZZA</h2>
+            
+            <details>
+                <p>
+                <summary>  <strong> Ingrédients : </strong> </summary>
+            <ul>
+        
+            <li> spaghetti</li>
+            <li> lardons </li> 
+            <li>oeufs</li>
+            <li> parmesan </li>
+            <li>poivre</li>
+        
+            </ul> 
+                 </p>
+               
+               </details>
+
+
+           
+               <p>  <a href="recettes/riz sauté.pdf" download>Télécharger la recette</a> </p> 
+        </div>
+        
+        <video src="../Video/pizza.mp4" controls ></video>
+        <div class="recette">
+            <h2>Recette de la PIZZA</h2>
+
+            <details>
+                <p>
+                <summary>  <strong> Ingrédients : </strong> </summary>
+            <ul>
+        
+            <li> spaghetti 
+            <li> lardons </li> 
+            <li>oeufs</li>
+            <li> parmesan </li>
+            <li>poivre</li>
+        
+            </ul> 
+                 </p>
+               
+               </details>
+
+
+            
+            
+            
+            <img src="../images/css.jpg" alt="recette_cuisine">
+            <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a>
+            <p>&copy; <strong>  2024 Recettes de cuisine <strong> </p>
+        </div>
+    </div>
+
+    <script>
+        function search() 
+        {
+            var input = document.getElementById('searchInput').value.toLowerCase();
+            var recettes = document.getElementsByClassName('recette');
+
+            for (var i = 0; i < recettes.length; i++) 
+            {
+                var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+                if (titre.includes(input)) 
+                {
+                    recettes[i].style.display = '';
+                } 
+                  else
+                   {
+                    recettes[i].style.display = 'none';
+                   }
+            }
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette du Eru</h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/eru.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette du eru</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+             s }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette du Gateau glacé au chocolat</h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/chocolat.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette du Gateau glacé au chocolat</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+             s }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette du Gateau glacé a la vanille</h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/vanille.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette du Gateau glacé a la vanille</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+             s }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette du Gateau glacé a la fraise </h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/fraise.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette du Gateau glacé a la fraise </h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+              }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette du Gateau de Grand-mére</h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/gateau mouelleux.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette du Grand-mére</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+             s }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette des crépes</h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/crepes.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette des crépes</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+             s }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette du Pains farcis</h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/pains.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette du Pains farcis</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+             s }
+        }
+    }
+
+</script>
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette du Glacage </h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/glace.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette du Glacage fait maison</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'Nous n"avons pas cette recettes';
+             s }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<h1>Recettes de cuisine</h1>
+
+<input type="text" id="searchInput" placeholder="Rechercher une recette...">
+<button onclick="search()">Rechercher</button>
+
+<div id="recettes">
+    <div class="recette">
+        <h2>Recette des Tortillas</h2>
+
+        <details>
+        <p>
+        <summary>  <strong> Ingrédients : </strong> </summary>
+    <ul>
+
+    <li> spaghetti</li>
+    <li> lardons </li> 
+    <li>oeufs</li>
+    <li> parmesan </li>
+    <li>poivre</li>
+
+    </ul> 
+         </p>
+       
+       </details>
+
+       <p>  <a href="recettes/pilé plantain mure.pdf" download>Télécharger la recette</a> </p> 
+    </div>
+    
+    <video src="../Video/tortilla.mp4" controls ></video>
+    <div class="recette">
+        <h2>Recette des Tortillas</h2>
+
+        <details>
+            <p>
+            <summary>  <strong> Ingrédients : </strong> </summary>
+        <ul>
+    
+        <li> spaghetti</li>
+        <li> lardons </li> 
+        <li>oeufs</li>
+        <li> parmesan </li>
+        <li>poivre</li>
+    
+        </ul> 
+             </p>
+           
+           </details>
+       
+       
+        <img src="../images/css.jpg" alt="recette_cuisine">
+    <p> <a href="recettes/tarte_aux_pommes.pdf" download>Télécharger la recette</a> </p>
+        <p>&copy; <strong>  2024 Recettes de cuisine </strong> </p>
+    </div>
+</div>
+
+<script>
+    function search() {
+        var input = document.getElementById('searchInput').value.toLowerCase();
+        var recettes = document.getElementsByClassName('recette');
+
+        for (var i = 0; i < recettes.length; i++)
+         {
+            var titre = recettes[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+            if (titre.includes(input))
+             {
+                recettes[i].style.display = '';
+             } else
+              {
+                recettes[i].style.display = 'none';
+              }
+        }
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

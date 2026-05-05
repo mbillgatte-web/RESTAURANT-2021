@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulaire de Connexion</title>
+</head>
+
+
+<!-- 
+
+Toute cette partie contenue dans le style permet d'appliquer des
+modifications sur l'apparence finale de la page de connexion.
+Notamment mettre le texte au centre, donner une ecriture de couleur blanche 
+au texte et attribuer une couleur noire comme fond d'ecran .
+ -->
+
+
+
+<!-- 
+Dans le fieldset, une image est inserée et  modifiée  notamment au niveau de la taille comme fond d'ecran pour encadrer
+le formulaire.
+-->
+
+
+
+
+
+<style>
+
+
+  body
+  {     text-align: center;
+        color: aliceblue;
+        background-color: rgba(8, 7, 8, 0.842) ;
+  } 
+  
+  a 
+  {
+    color: rgb(11, 11, 240);
+  }
+
+
+  fieldset
+  {  
+    background-size: 200px;
+    background-image: url(../images/menu2.jpg) ;
+     
+
+  }
+
+
+  
+</style>
+
+
+<body>             
+              <!-- 
+                   Dans le corps , un formulaire est crée grace à la balise form
+                   avec l'attribut action ,on indique la page qui devra s'ouvrir plutard
+               -->
+           
+                    <form action="ACC.html" method="post">
+
+<fieldset>   
+                  <legend><b><h2>Connexion <h2></h2></b></legend>
+
+     
+                <!-- les balises label et input permettent respectivement de creer  un libellé 
+                      et d'inserer une zone de saisie pour l'utilisateur 
+                    
+                    les zones de texte peuvent etre de types differents en fonction de l'elts a entrés
+                  
+                     lattribut required permerd de rendre u champs obligatoire a remplire ppour l'utilisateur -->
+
+
+
+        <label for="username">Nom d'utilisateur 👨‍💻:</label><br>
+        <input type="text" id="username" name="username" size="20" required><br><br>
+
+
+
+        <label for="telephone">Numero de telephone 📞:</label><br>
+        <input type="tel" id="telephone" name="telephone" size="9" required><br><br>
+    
+
+
+
+
+
+        <label for="password">Mot de passe 🔐 :</label><br>
+        <input type="password" id="password" name="password" size="4" required><br><br>
+    
+       
+    
+       
+       
+               <input type="submit" value="Se connecter "> </a>
+
+
+
+</fieldset>
+
+
+
+
+
+         <p>Pas encore inscrit ? Cliquez ici 👇 pour vous inscrire.</p>
+
+         <p> <a href="inscript_pag.html">S'inscrire</a> </p>
+
+ 
+ <!--A la fin je ferme les balise form body et html aui ont ete ouverte -->
+ 
+ 
+</form>
+</body>
+</html>

@@ -1,0 +1,85 @@
+@keyframes fadeIn  {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+ 
+body 
+ {  
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+      background-image: url(../images/menu2.jpg)     ;  
+      font-family: Arial, sans-serif;
+      margin: 0 ;
+      padding: 0 ;
+      .h3
+      {
+        color: rgba(240, 141, 195, 0.842) ; 
+      }
+   
+ }
+
+          a
+           {
+           text-align: center;
+           font-weight: 800 ;
+           color:rgba(248, 241, 245, 0.979)  ;
+           text-decoration: none;
+           }
+
+                a:hover 
+                   {
+                    color: #f01b1b;
+    
+                   }
+
+                      .h1
+                        {
+                         text-align: center;
+                         border: 5px double rgb(71, 71, 71);
+                         background-color:  rgba(240, 141, 195, 0.842) ; 
+                         border-radius:  20px ;
+                        }
+                        h2
+                        {
+                          text-align: center;
+                          color: rgb(197, 84, 102);
+                          border-radius: 20px;
+                          text-shadow: palevioletred;
+                          
+                        }
+                    
+                    
+
+
+
+
+                        
+
+                        .acc
+                          {
+                            background-color:  rgba(240, 141, 195, 0.842) ; 
+                            text-align: center;
+                          }
+
+
+       div.vedette
+       {
+        display: inline;
+       }
+
+
+
+ 
+ img
+ {    height: 20%; 
+      width: 15%
+ }
+
+      div.end
+      {
+        background-color: aliceblue;
+      }

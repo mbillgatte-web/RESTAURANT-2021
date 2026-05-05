@@ -1,0 +1,127 @@
+/* style.css */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+header h1 {
+  margin: 0;
+  animation: fadeIn 1s ease-in-out;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 10px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+.hero {
+  background-image: url('../images/IAI.jpg');
+  background-size: cover;
+  text-align: center;
+  padding: 100px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.hero h2,
+.hero p {
+  color: #fff;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #333;
+  color: #d63d3d;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-top: 20px;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #ffcc00;
+}
+
+.featured-recipes {
+  text-align: center;
+  padding: 50px;
+}
+
+.featured-recipes h2 {
+  margin-bottom: 30px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.recipe {
+  display: inline-block;
+  margin: 10px;
+  text-align: left;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.recipe img {
+  width: 200px;
+  height: 150px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.recipe h3 {
+  margin: 10px 0;
+}
+
+.recipe p {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.recipe:hover img {
+  transform:scale(1.1);
+}
+
+.footer {
+  background-color: #b12b2b;
+  color: #c02c2c;
+  text-align: center;
+  padding: 20px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  animation: fadeIn 1s ease-in-out;
+}
